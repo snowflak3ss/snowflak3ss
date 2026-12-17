@@ -1,3 +1,3 @@
-![](https://cdn.discordapp.com/attachments/1423358505196326934/1582543796011405342/ss_4dadf53b779f8be61bc265d7bdf6ce65e7642f68.1920x1080.jpg?ex=6b232243&is=6b21d0c3&hm=83d0e123c949a497a46fc661e4845f95653c882e970c7a257507c99985c10cc3)
+![meow](https://insertcoins.press/_next/image?url=%2Fimages%2Faminima%2Fscreenshot-2.webp&w=750&q=75&dpl=dpl_6ZBzr2yBgFeXe8BP5Ty59FDctTP9)
 
 still in wip
